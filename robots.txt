@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://foret02.github.io/BL0G/sitemap-index.xml
